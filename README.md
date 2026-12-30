@@ -6,7 +6,7 @@ Independent developer and designer, founder of [Astraiva](https://astraiva.app/)
 
 - **[LinguaTomo](https://astraiva.app/apps/linguatomo.html)** — offline-first Japanese learning app on the web and Google Play.
 - **[Silvae](https://astraiva.app/apps/silvae.html)** — plant care app with watering schedules, plant ID and a growth journal, on web and Google Play.
-- **[SnapSquish](https://astraiva.app/apps/snapsquish.html)** — offline Android converter: HEIC to JPG, exact KB limits and clean PDFs. [Live on Google Play](https://play.google.com/store/apps/details?id=com.snapsquish.app).
+- **[SnapSquish](https://astraiva.app/apps/snapsquish.html)** — offline Android converter: HEIC to JPG, exact KB limits and clean PDFs. [Live on Google Play](https://play.google.com/store/apps/details?id=com.snapsquish.app). [Feedback and release notes on GitHub](https://github.com/Jadax/SnapSquish).
 - **[Wishweaver's Rest](https://astraiva.app/apps/wishweaver.html)** — a cozy sky-isle game about tending wishes. [Out now on itch.io](https://jadax2000.itch.io/wishweavers-rest).
 - **Free browser tools** — [VibeGaffer](https://astraiva.app/apps/vibegaffer.html) (FPL squad optimizer), [GMAT 750+ Trainer](https://astraiva.app/apps/gmat-trainer.html), [Humanizer](https://astraiva.app/apps/humanizer.html), [ChessApex](https://astraiva.app/apps/chessapex.html), plus Tampermonkey advisors for GPRO, TrophyManager, Planetarium Manager and From The Pavilion.
 - **In development** — Crown of Scars and Stumped!, both built in Godot 4.
